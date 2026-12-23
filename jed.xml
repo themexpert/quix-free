@@ -5,13 +5,13 @@
         <description>Next generation drag and drop page builder for Joomla.</description>
         <element>pkg_quix</element>
         <type>package</type>
-        <version>6.5.1</version>
+        <version>6.5.2</version>
         <infourl title="Quix Page Builder">https://www.themexpert.com/quix-pagebuilder</infourl>
         <changelogurl>https://raw.githubusercontent.com/themexpert/quix-free/main/changelog.xml</changelogurl>
         <downloads>
-            <downloadurl type="full" format="zip">https://github.com/themexpert/quix-free/releases/download/6.5.1/pkg_quix_free.zip</downloadurl>
+            <downloadurl type="full" format="zip">https://github.com/themexpert/quix-free/releases/download/6.5.2/pkg_quix_free.zip</downloadurl>
         </downloads>
-        <sha256>087ce5e0e43c3daf3c0076e9e161c995cc4982e5fee2286484ff405e9efbba72</sha256>
+        <sha256>a3bd481f9af813593e8ed114e2fbce0390b49471a3b8c1f6951035a4c109faec</sha256>
         <maintainer>ThemeXpert</maintainer>
         <maintainerurl>https://www.themexpert.com</maintainerurl>
         <targetplatform name="joomla" version="(3\.10|4\.|5\.|6\.)"/>

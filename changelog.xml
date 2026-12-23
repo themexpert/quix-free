@@ -3,6 +3,28 @@
     <changelog>
         <element>pkg_quix</element>
         <type>package</type>
+        <version>6.5.2</version>
+        <security>
+            <item>JMedia no longer installs an unused file manager endpoint that didn't check who was signed in. Updating removes it.</item>
+        </security>
+        <fix>
+            <item>Custom Code styles show in the builder again, so pages look the same while editing as on your site.</item>
+            <item>Joomla no longer reports update errors for JMedia Pro, InstantPage and other old ThemeXpert extensions.</item>
+            <item>Fixed the TinyMCE editor not loading in the builder on Joomla 4 and later.</item>
+            <item>Fixed the TinyMCE editor showing blank in the builder on Joomla 3.</item>
+        </fix>
+        <addition>
+            <item>A new Simple text editor opens by default in the builder, and it's fast. You can switch to TinyMCE or JCE at any time, and Quix remembers your choice.</item>
+        </addition>
+        <change>
+            <item>When your Pro licence expires, your site keeps working as before: Pro elements, Quix headers and footers, Custom Code and SEO markup stay on your pages. You can still edit what you already built. Adding new Pro elements, templates or headers needs a renewed licence.</item>
+            <item>Expired licence: you can still remove Custom Code from the Custom Code screen.</item>
+            <item>Bundled JMedia 1.6.5, with proper extension names and translatable labels.</item>
+        </change>
+    </changelog>
+    <changelog>
+        <element>pkg_quix</element>
+        <type>package</type>
         <version>6.5.1</version>
         <fix>
             <item>The AI Section Generator works again with Claude.</item>
